@@ -1,0 +1,6 @@
+/.vs/
+/build/
+/data/
+/logs/
+*.exe
+*.user
