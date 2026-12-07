@@ -18,7 +18,7 @@ private:
 
     unordered_map<int, Pipe> pipes;
     unordered_map<int, CS> stations;
-    map<int, Connection> connections; // ID трубы -> две КС
+    map<int, Connection> connections;
 
 public:
     void AddPipe(const Pipe& pipe);

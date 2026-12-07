@@ -27,7 +27,6 @@ public:
 
 
 
-// Макросы и redirect_output_wrapper выше взяты из https://github.com/papilinatm/cpp_lessons_2020/blob/master/cpp_lessons/utils.h
 #include <cmath>
 #include <sstream>
 #include <stdexcept>

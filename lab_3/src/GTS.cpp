@@ -172,7 +172,6 @@ void GTS::TopologicalSort() const
         if (count == 0)
             ready.push(id);
 
-    // Убираем станции без входящих труб и уменьшаем счётчики их соседей.
     vector<int> order;
     while (!ready.empty())
     {
